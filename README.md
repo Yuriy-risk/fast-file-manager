@@ -17,6 +17,7 @@ fast-file-manager/
 ├─ package.json # Настройки Node.js проекта
 ├─ tsconfig.json # Настройки TypeScript
 └─ README.md # Этот файл
+<img width="631" height="366" alt="image" src="https://github.com/user-attachments/assets/14872810-c3cb-4351-a5ea-c36b1423e268" />
 
 
 ---
